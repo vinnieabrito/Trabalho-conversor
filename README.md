@@ -1,5 +1,1 @@
-﻿# Trabalho-conversor
-Feito por Vinícius Antônio de Brito e Jonas de Moura Mendes 
-para a disciplina de Arquitetura e Organização de Computadores.
-Código feito em c++
-Tendo como objetivo principal a conversão de bases numéricas, restrita a cinco bases específicas: 2, 3, 8, 10 e 16.
+﻿
